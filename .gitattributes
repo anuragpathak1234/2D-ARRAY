@@ -1,0 +1,4 @@
+campusroute/views/*.svg linguist-generated=true
+*.txt text eol=lf
+*.svg text eol=lf
+campusroute/try_it.ipynb linguist-generated=true
