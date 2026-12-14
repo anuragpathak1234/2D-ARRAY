@@ -2,7 +2,7 @@
 
 **Would you walk six extra steps to skip a crowded passage?** This C++17 route planner compares the fewest steps, the lowest travel cost and the lowest cost without stairs on a fictional campus.
 
-[Try it in Google Colab](https://colab.research.google.com/github/anuragpathak1234/2D-ARRAY/blob/main/campusroute/try_it.ipynb) · [Read the algorithm](campusroute/planner.hpp) · [See the tests](campusroute/test.cpp)
+[Try the live map](https://anuragpathak1234.github.io/#campusroute) · [Open in Google Colab](https://colab.research.google.com/github/anuragpathak1234/2D-ARRAY/blob/main/campusroute/try_it.ipynb) · [Read the algorithm](campusroute/planner.hpp) · [See the tests](campusroute/test.cpp)
 
 ![Three paths on the same map. The direct route takes 14 steps and costs 26. The stairs take 20 steps and cost 20. The step-free detour takes 24 steps and costs 24.](campusroute/views/quad.svg)
 
